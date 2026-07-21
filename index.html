@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title> ATM MACHINE</title>
+ <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="atm-box">
+    <h2> Bank ATM</h2>
+
+    <!-- Step 1: PIN  box -->
+    <div id="loginBox">
+      <input type="password" id="pinInput" placeholder="Enter 4 Digit PIN">
+      <button onclick="checkPIN()">Enter</button>
+    </div>
+
+    <!-- Step 2:If PIN is right-->
+    <div id="menuBox" style="display:none;">
+      <p>Balance: <span id="balance">50000</span> PKR</p>
+      <input type="number" id="amountInput" placeholder="Enter Amount">
+      <br>
+      <button onclick="withdraw()">Withdraw</button>
+      <button onclick="deposit()">Deposit</button>
+    </div>
+
+    <div id="screen">Welcome! Enter PIN</div>
+  </div>
+
+  <script src="./script.js">
+
+
+  </script>
+
+</body>
+</html>
